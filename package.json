@@ -1,0 +1,15 @@
+{
+  "name": "@haritias/string-cleaner",
+  "version": "1.0.1s",
+  "main": "index.js",
+  "bin": {
+    "unaccent": "./bin/unaccent.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Asmaa Hariti",
+  "license": "ISC",
+  "description": "Normalize UTF-8 strings by removing accents and unwanted characters"
+}
